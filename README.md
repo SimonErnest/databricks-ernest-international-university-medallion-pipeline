@@ -88,7 +88,11 @@ flowchart LR
 * **Degree Level Breakdown:** Revenue and outstanding receivables segmented by Diploma, Undergraduate, Master's, and PhD programs.
 * **Department Head & Student Watchlist Tables:** Tracks collection performance by Department Head alongside top student accounts with outstanding balances.
 
-![Ernest International University AI/BI Dashboard](assets/university_dashboard.png)
+
+<img width="1152" height="655" alt="P041" src="https://github.com/user-attachments/assets/a8c994cc-c384-4845-8620-6a45bb60a958" />
+<img width="1488" height="707" alt="P042" src="https://github.com/user-attachments/assets/51602302-0d09-4ff7-9c99-b28326b80cb7" />
+<img width="1482" height="706" alt="P043" src="https://github.com/user-attachments/assets/35f3618e-05f8-461e-a9db-2c8de41a20e1" />
+
 
 ### Self-Service Analytics with Databricks Genie
 Connected to `academic_finance_metrics`, `gold_course_lecturer_performance`, and `gold_student_balances_owing` to answer natural-language questions such as:
@@ -96,4 +100,12 @@ Connected to `academic_finance_metrics`, `gold_course_lecturer_performance`, and
 * *"Which Department Head oversees the department with the highest outstanding student balance?"*
 * *"List the top 10 PhD and Master's courses by total tuition collected."*
 
-![Ernest International University Genie Space](assets/university_genie.png)
+<img width="765" height="628" alt="GP041" src="https://github.com/user-attachments/assets/55ad1deb-7bbd-4f93-9b76-0c0db038aa76" />
+<img width="1111" height="442" alt="GP042" src="https://github.com/user-attachments/assets/52960686-1fcb-4714-a91b-17f096f0da1f" />
+<img width="780" height="597" alt="GP043" src="https://github.com/user-attachments/assets/6d20f017-7420-4cda-8552-567b59ad401a" />
+<img width="748" height="565" alt="GP044" src="https://github.com/user-attachments/assets/547a1978-0069-47bf-9eab-5b9fc90cb600" />
+
+
+
+
+
